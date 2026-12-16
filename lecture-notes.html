@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lecture notes: Get In, Get Connected, First Skill</title>
+<meta name="description" content="The full talk track for Get In, Get Connected, First Skill.">
+<meta name="author" content="Carlos Marquez">
+<link rel="icon" href="data:,">
+<style>
+:root {
+  --ink: #1f2328;
+  --ink-soft: #3b4148;
+  --ink-muted: #6b7178;
+  --blue: #1d3fb8;
+  --paper: #ffffff;
+  --page: #f3f3f1;
+  --rule: #dcdedf;
+  --cue-bg: #fff7e0;
+  --cue-rule: #e2b93b;
+  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { background: var(--page); }
+body {
+  margin: 0;
+  color: var(--ink-soft);
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.65;
+  -webkit-text-size-adjust: 100%;
+}
+main {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 48px 56px 40px;
+  background: var(--paper);
+  min-height: 100vh;
+}
+a { color: var(--blue); }
+header h1 {
+  margin: 0 0 6px;
+  font-family: var(--sans);
+  font-size: 34px;
+  line-height: 1.2;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+header .subtitle { margin: 0 0 18px; font-size: 20px; color: var(--ink-muted); }
+dl.meta {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 4px 14px;
+  margin: 18px 0 8px;
+  font-family: var(--sans);
+  font-size: 15px;
+}
+dl.meta dt { font-weight: 700; color: var(--ink); }
+dl.meta dd { margin: 0; }
+nav.links { margin: 16px 0 0; font-family: var(--sans); font-size: 15px; }
+nav.links a { margin-right: 18px; }
+article.slide {
+  border-top: 1px solid var(--rule);
+  margin-top: 40px;
+  padding-top: 30px;
+  break-inside: auto;
+}
+article.slide h2 {
+  margin: 0 0 16px;
+  font-family: var(--sans);
+  font-size: 23px;
+  line-height: 1.3;
+  color: var(--ink);
+}
+a.thumb {
+  display: block;
+  margin: 0 0 20px;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.14);
+  break-inside: avoid;
+}
+a.thumb img { display: block; width: 100%; height: auto; }
+article.slide p { margin: 0 0 1em; }
+article.slide strong { color: var(--ink); }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.85em;
+  background: #f1f2f3;
+  padding: 0.05em 0.3em;
+  border-radius: 3px;
+}
+a.cite { text-decoration: none; }
+.cue {
+  margin: 1.4em 0 0.4em;
+  padding: 12px 18px 4px;
+  background: var(--cue-bg);
+  border-left: 4px solid var(--cue-rule);
+  border-radius: 4px;
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.55;
+  break-inside: avoid;
+}
+.cue .cue-label {
+  margin: 0 0 0.4em;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #8a6400;
+}
+section.sources { border-top: 1px solid var(--rule); margin-top: 40px; padding-top: 24px; }
+section.sources h2 { font-family: var(--sans); font-size: 23px; color: var(--ink); margin: 0 0 12px; }
+section.sources ol { padding-left: 0; list-style: none; font-size: 16px; font-family: var(--sans); }
+section.sources li { margin: 0 0 8px; padding-left: 2.6em; text-indent: -2.6em; overflow-wrap: anywhere; }
+section.sources .n { display: inline-block; width: 2.6em; text-indent: 0; color: var(--ink-muted); }
+footer {
+  border-top: 1px solid var(--rule);
+  margin-top: 40px;
+  padding-top: 18px;
+  font-family: var(--sans);
+  font-size: 14px;
+  color: var(--ink-muted);
+}
+footer p { margin: 0 0 4px; }
+@media (max-width: 640px) {
+  body { font-size: 17px; }
+  main { padding: 28px 16px 32px; }
+  header h1 { font-size: 27px; }
+  article.slide h2 { font-size: 20px; }
+}
+@media print {
+  @page { margin: 16mm 16mm 18mm; }
+  html, body { background: #fff; }
+  body { font-size: 11.5pt; line-height: 1.5; }
+  main { max-width: none; padding: 0; box-shadow: none; min-height: 0; }
+  nav.links { display: none; }
+  a { color: inherit; text-decoration: none; }
+  a.thumb { box-shadow: none; border: 1px solid var(--rule); max-width: 70%; }
+  article.slide { break-before: page; border-top: 0; margin-top: 0; padding-top: 0; }
+  article.slide h2 { break-after: avoid; }
+  .cue { background: #fbf6e6; }
+  section.sources { break-before: page; border-top: 0; }
+  section.sources a::after { content: " " attr(href); font-size: 9pt; color: var(--ink-muted); }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Get In, Get Connected, First Skill</h1>
+<p class="subtitle">Claude Masterclass, Part One, Session 1</p>
+<dl class="meta">
+<dt>Speaker</dt><dd>Carlos Marquez</dd>
+<dt>Audience</dt><dd>Busy professionals who are new to Claude and do no programming</dd>
+<dt>Duration</dt><dd>about 4 minutes (3 slides, about 610 spoken words)</dd>
+</dl>
+<nav class="links"><a href="index.html">Open the deck</a><a href="deck.pptx">PowerPoint file</a><a href="deck.pdf">PDF</a><a href="deck-with-notes.pdf">PDF with notes</a><a href="lecture-notes.md">Markdown</a></nav>
+</header>
+<article class="slide" id="slide-1">
+<h2>Slide 1: Get In, Get Connected</h2>
+<a class="thumb" href="index.html#/0" title="Open slide 1 in the deck"><img src="img/slide-01.jpg" alt="Whiteboard slide 1 of 3: Get In, Get Connected. Session 1: from first question to first skill. On the board: ASK; BRIEF; DELEGATE; SYSTEMATIZE; one question; time back; first skill today; Carlos Marquez. Statement: Claude earns its place by giving you time back" width="1376" height="768" loading="lazy" decoding="async"></a>
+<p><strong>What if the most useful thing Claude does for you isn&#39;t answering questions at all?</strong> Picture the last week you had. Think of the emails you sorted, the calendar you juggled, the small jobs that each took ten minutes and somehow ate the whole afternoon. Most people meet Claude as a very smart search box, ask it one question, and stop there. That&#39;s the first stone on this path, and it&#39;s where almost everyone stays.</p>
+<p>Here&#39;s the thing. Each stone on the board hands Claude a bigger piece of the work. When you <strong>brief</strong>, you give it context and a goal. When you <strong>delegate</strong>, you hand over a whole job. And when you <strong>systematize</strong>, Claude does that job the same way every time, without you explaining it again. Think of it like training a new assistant: the first week you explain everything, and by the third week they just know how you like it done.</p>
+<p>So today isn&#39;t about learning features. It&#39;s about getting time back, starting this week. <strong>Claude earns its place by giving you time back.</strong> By the end of these two hours you&#39;ll have walked from the first stone to the last one, with a real skill that runs on your own email. Let&#39;s start with how you&#39;ll talk to it.</p>
+<div class="cue"><p class="cue-label">For the presenter, not to read aloud</p><p>Point at each stone as you name it. Ask the participant to name three things that ate their time this week before moving on; they write them in part 1 of the handout. Then switch to the live demo of your daily brief.</p></div>
+</article>
+<article class="slide" id="slide-2">
+<h2>Slide 2: Reading Runs, Sending Asks</h2>
+<a class="thumb" href="index.html#/1" title="Open slide 2 in the deck"><img src="img/slide-02.jpg" alt="Whiteboard slide 2 of 3: Reading Runs, Sending Asks. The one rule for every connector. On the board: YOUR EMAIL; read: runs; send; delete; change; asks first; Manual; no passwords in chat. Statement: Claude reads freely, but asks before it acts" width="1376" height="768" loading="lazy" decoding="async"></a>
+<p><strong>Why would you ever let an assistant read your email but not send it?</strong> Imagine hiring someone brilliant on their first day. You&#39;d happily let them sort your inbox and tell you what needs you. But you probably wouldn&#39;t let them reply to your biggest client before you&#39;ve seen the words. That&#39;s not distrust. That&#39;s just how good working relationships start.</p>
+<p>Connectors work exactly like that, and you decide where the line sits. On the left of the board, reading runs on its own: Claude can search and summarize without stopping to ask. On the right, anything that sends, deletes or changes waits for you. You might be thinking that one setting is enough. Here&#39;s where it gets interesting: the switch at the bottom matters too. <strong>When the message box is on Manual, Claude stops and asks before it acts.</strong></p>
+<p>And one more thing, drawn in the corner. You always sign in yourself, on Google&#39;s or Microsoft&#39;s own page. <strong>Claude reads freely, but asks before it acts.</strong> Keep that rule and you can connect your real life to Claude without losing sleep over it. Now let&#39;s connect your email and see it work.</p>
+<div class="cue"><p class="cue-label">For the presenter, not to read aloud</p><p>Point left, then right, then at the Manual switch. This slide sits right before the live email connection in block 5. Caveat: permission labels differ by screen (Needs approval or Always ask); the handout covers both.</p></div>
+</article>
+<article class="slide" id="slide-3">
+<h2>Slide 3: A Skill Is a Recipe</h2>
+<a class="thumb" href="index.html#/2" title="Open slide 3 in the deck"><img src="img/slide-03.jpg" alt="Whiteboard slide 3 of 3: A Skill Is a Recipe. Your project knows you. A skill knows a task.. On the board: PROJECT; about you; 1; 2; 3; SKILL; about a task; turn this into a skill; run 1; run 2. Statement: Explain it once, and it runs the same every time" width="1376" height="768" loading="lazy" decoding="async"></a>
+<p><strong>How many times have you explained the same thing to the same person?</strong> Think about the jobs you do every week the same way: sorting the inbox, preparing for a meeting, writing the Monday update. Each time, the steps live in your head, and each time you start from zero. That repetition is exactly where your time goes.</p>
+<p>On the left of the board is your project. It knows who you are, how you like answers, what your week looks like. On the right is something different: a skill. Think of it like a recipe card. It has a name, a short description that tells Claude when to use it, and the steps. <strong>Your project is about you; a skill is about a task.</strong> And here&#39;s the fascinating part: you don&#39;t write it yourself. You do the job once with Claude, then you simply say, turn this into a skill.</p>
+<p>That&#39;s the move from briefing to systematizing, the last stone on the path we started with. <strong>Explain it once, and it runs the same every time.</strong> In a few minutes you&#39;ll do it with your own inbox, run it twice, and improve it once. That&#39;s your first skill, and it&#39;s yours to keep.</p>
+<div class="cue"><p class="cue-label">For the presenter, not to read aloud</p><p>Show this right before block 7. Then go live: the participant asks Claude to turn the inbox summary into a skill. Point at the two check marks: he runs it twice.</p></div>
+</article>
+<footer>
+<p>© 2026 learningscience.ai. All rights reserved.</p>
+<p>Made by DrLee.ai</p>
+</footer>
+</main>
+</body>
+</html>
